@@ -5,7 +5,7 @@ signalwire-swaig==2.7.2
 schedule==1.2.2
 pytz==2026.2
 requests==2.34.2
-Werkzeug==3.1.8
+Werkzeug==3.1.9
 Jinja2==3.1.6
 itsdangerous==2.2.0
 click==8.4.1
