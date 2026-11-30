@@ -1,4 +1,4 @@
 Flask==3.1.0
 python-dotenv==1.1.0
-Requests==2.32.3
+Requests==2.33.0
 signalwire==2.1.1
